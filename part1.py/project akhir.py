@@ -26,3 +26,4 @@ print()
 print(f"Disk: {disk.total}")
 print(f"Disk dalam GB: {total_disk_gb:.2f} GB")
 
+# prniti urrefjfkj
